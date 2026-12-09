@@ -1,0 +1,6 @@
+{
+  "name": "VIP CITY — University Residence Wi-Fi Portal",
+  "description": "Premium captive portal and network authentication platform for the VIP CITY university residence. Your Campus, Your Connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
